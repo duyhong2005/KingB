@@ -1,0 +1,25 @@
+{% extends "layout.html" %}
+{% block content %}
+
+<h3 class="text-danger mb-3">Thanh toán</h3>
+
+<div class="card p-4 shadow col-md-6">
+    <p><b>Sân:</b> {{ booking.court }}</p>
+    <p><b>Ngày:</b> {{ booking.date }}</p>
+    <p><b>Giờ:</b> {{ booking.time }}</p>
+    <p><b>Giá:</b> {{ booking.price }} VNĐ</p>
+
+    <form method="post">
+        <button class="btn btn-danger w-100">Xác nhận thanh toán</button>
+    </form>
+</div>
+<ul class="list-group mb-4">
+    <li class="list-group-item"><b>Sân:</b> {{ booking.court }}</li>
+    <li class="list-group-item"><b>Ngày:</b> {{ booking.date }}</li>
+    <li class="list-group-item"><b>Giờ:</b> {{ booking.time }}</li>
+    <li class="list-group-item text-danger">
+        <b>Tổng tiền:</b> {{ booking.price }} VNĐ
+    </li>
+</ul>
+
+{% endblock %}
